@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+wea_venv312/
+wea_venv/
+.env
+
+# Log files with potentially sensitive data
+*.log
+
+# Exclude sample files with API keys
+sample_docs/AI-Python-CheatSheet.txt
+

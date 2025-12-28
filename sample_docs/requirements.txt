@@ -1,0 +1,57 @@
+# Core RAG Dependencies
+# Compatible with Python 3.13.5
+
+# Weaviate Vector Database
+weaviate-client==4.9.3
+
+# Document Processing with Unstructured.io
+unstructured==0.16.9
+unstructured[pdf]==0.16.9
+unstructured[docx]==0.16.9
+
+# Unstructured dependencies
+python-docx==1.1.2
+python-pptx==1.0.2
+pillow==11.0.0
+pdfminer.six==20231228
+pdf2image==1.17.0
+pytesseract==0.3.13
+
+# LangChain for RAG orchestration
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-core==0.3.28
+langchain-openai==0.2.14
+langchain-text-splitters==0.3.4
+
+# OpenAI
+openai==1.59.3
+
+# Embedding Models
+sentence-transformers==3.3.1
+transformers==4.47.0
+torch==2.5.1
+
+# HuggingFace
+huggingface-hub==0.26.5
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.10.4
+pydantic-settings==2.7.0
+
+# Type hints and validation
+typing-extensions==4.12.2
+
+# Additional utilities
+numpy==2.2.0
+pandas==2.2.3
+
+# Optional: For better PDF processing
+pypdf==5.1.0
+
+# Optional: For document loaders
+python-magic==0.4.27
+
+# Development and logging
+colorlog==6.9.0
